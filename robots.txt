@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viki-restaurant.co.il/sitemap.xml
